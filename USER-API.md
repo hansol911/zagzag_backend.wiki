@@ -44,7 +44,7 @@
 
 <br>
 
-💡 `PUT/users`  
+💡 `PUT /users`  
 > user 수정
 ### *request*
 ```json
