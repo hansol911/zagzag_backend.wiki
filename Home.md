@@ -1,7 +1,4 @@
-# 📃 API 명세서
-
-
-***
+# 📃 API 명세서  
 
 ## USER
-`POST /users`
+## PRODUCT
