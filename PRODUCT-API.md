@@ -8,7 +8,7 @@
     "price": 1000,                               //상품가격
     "image": "jelly.png",                        //사진
     "quantity": 20,                              //재고
-    "categoryId": 3                             //카테고리
+    "categoryId": 3                              //카테고리
 }
 ```
 ### *response*
@@ -36,12 +36,12 @@ param : categoryId
 ```json
 [
      {
-        "name": "곱창",                          //상품명
-        "price": 8000,                          //상품가격
-        "image": "f.jpg",                       //이미지
-        "quantity": 8,                          //재고
-        "categoryId": 3,                        //카테고리
-        "created": "2020-12-19T13:32:01.939298" //상품등록날짜
+        "name": "곱창",                            //상품명
+        "price": 8000,                            //상품가격
+        "image": "f.jpg",                         //이미지
+        "quantity": 8,                            //재고
+        "categoryId": 3,                          //카테고리
+        "created": "2020-12-19T13:32:01.939298"   //상품등록날짜
      },
      {
         "name": "삼겹살",
