@@ -1,4 +1,4 @@
 # 📃 API 명세서  
 
-## [USER]()
+## [USER](https://github.com/hansol911/zagzag_backend/wiki/USER-API)
 ## PRODUCT
