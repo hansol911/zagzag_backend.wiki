@@ -1,3 +1,3 @@
-Welcome to the zagzag_backend wiki!  
+*Welcome to the zagzag_backend wiki!*  
 
-GO 📃 [API 명세서](https://github.com/hansol911/zagzag_backend/wiki/%F0%9F%93%83-API-%EB%AA%85%EC%84%B8%EC%84%9C)
+## 📃 [API 명세서](https://github.com/hansol911/zagzag_backend/wiki/%F0%9F%93%83-API-%EB%AA%85%EC%84%B8%EC%84%9C) 보기
