@@ -29,7 +29,7 @@
 <br>
 
 💡 `GET /products`  
-> product 전체조회
+> product 전체조회(카테고리별)
 ### *request*  
 param : categoryId
 ### *response*
@@ -65,7 +65,7 @@ param : categoryId
 ### *response*
 ```json
 {
-    "name": "아이스크림",                        //상품명
+    "name": "아이스크림",                       //상품명
     "price": 1000,                             //상품가격
     "image": "ice.png",                        //사진
     "quantity": 20,                            //재고
