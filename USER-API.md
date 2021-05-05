@@ -43,13 +43,14 @@
 ***
 
 <br>
+
 💡 `PUT/users`  
 > user 수정
 ### *request*
 ```json
 {
-    "name": "monkeyyyy",                  //이름
-    "addr": "gyeonggi",                   //주소
+    "name": "monkeyyyy",                //이름
+    "addr": "gyeonggi",                 //주소
 }
 ```
 ### *response*
